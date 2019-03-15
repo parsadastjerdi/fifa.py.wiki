@@ -1,3 +1,3 @@
 ```
-https://www.foxsports.com/soccer/stats/{endpoint}/{params}
+https://www.foxsports.com/soccer/{endpoint}/{params}
 ```
