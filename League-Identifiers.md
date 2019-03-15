@@ -2,12 +2,32 @@ Below is the list of identifiers used for each league. Each identifier is hardco
 
 Some leagues will provide extra data in the 'Discipline' section if they receive extra coverage compared to smaller leagues (e.g. EPL, La Liga, etc.)
 
+Currently, only featured leagues are supported.
+
 ### English Premier League
 - ID: EPL
 
 ### La Liga
 - ID: LLA
 
-### UEFA Europa
-- Not included due to lack of coverage
+### MLS
+- ID: MLS
+
+### Serie A
+- ID: SEA
+
+### Bundesliga
+- ID: BUN
+
+### Liga MX
+- ID: LMX
+
+### Ligue 1
+- ID: LGO
+
+### UEFA Champions League
+- ID: UFC
+
+### UEFA Nations League
+- ID: UFN
 
