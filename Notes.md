@@ -3,3 +3,5 @@ competition + team_id + season + position + country_id + grouping + weight_class
 
 #### Potential APIs
 - 'https://api.foxsports.com/sportsdata/v1/soccer/'
+
+Look into git-secret for storing api-keys
