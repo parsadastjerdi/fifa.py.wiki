@@ -14,8 +14,8 @@ Scorers | /v2/competitions/{id}/scorers | Scorers
 Match | /v2/matches/{id} | Match
 Match | /v2/matches | 
 Match | /v2/teams/{id}/matches | Team
-Team | /v2/teams/{id} | TeamDetails
+Team | /v2/teams/{id} | TeamSummary
 Areas | /v2/areas/ | 
 Areas | /v2/areas/{id} | 
 Player | /v2/players/{id}/matches | Player
-Player | /v2/players/{id} | PlayerDetails
+Player | /v2/players/{id} | PlayerSummary
