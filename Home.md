@@ -1,9 +1,10 @@
-Welcome to the fifa_py wiki!
+## Welcome to the fifa_py wiki!
 
-Notes:
+### Notes:
 - API doesn't allow using multiple competitions for a single call
 
-Add later if necessary?
+### Potential Additions:
+Team:
 - TeamDetails
 - TeamRoster
 - TeamPlayers
